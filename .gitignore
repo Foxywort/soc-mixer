@@ -1,0 +1,39 @@
+# Simulator generated files
+work/
+covdb/
+cov_html_report/
+covhtmlreport/
+cov_report/
+*.ucdb
+*.wlf
+*.vcd
+wlft*
+transcript
+*.log
+*.jou
+*.pb
+*.qdb
+*.qpg
+*.qtl
+*.sdb
+modelsim.ini
+modelsim.ini_new
+
+# Vivado generated files
+.Xil/
+*.runs/
+*.sim/
+*.hw/
+*.cache/
+*.gen/
+*.ip_user_files/
+*.dcp
+*.bit
+*.ltx
+*.wdb
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.bak
+*~
